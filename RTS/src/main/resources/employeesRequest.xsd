@@ -1,0 +1,23 @@
+<!--<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://ws.intothespring.developerhut.com"-->
+<!--           targetNamespace="http://ws.intothespring.developerhut.com" elementFormDefault="qualified">-->
+
+<!--    &lt;!&ndash; Request Element &ndash;&gt;-->
+<!--    <xs:element name="submitEmployees">-->
+<!--        <xs:complexType>-->
+<!--            <xs:sequence>-->
+<!--                &lt;!&ndash; List of Employee &ndash;&gt;-->
+<!--                <xs:element name="employees" maxOccurs="unbounded">-->
+<!--                    <xs:complexType>-->
+<!--                        <xs:sequence>-->
+<!--                            <xs:element name="empid" type="xs:int"/>-->
+<!--                            <xs:element name="ename" type="xs:string"/>-->
+<!--                            <xs:element name="salary" type="xs:decimal"/>-->
+<!--                            <xs:element name="position" type="xs:string"/>-->
+<!--                        </xs:sequence>-->
+<!--                    </xs:complexType>-->
+<!--                </xs:element>-->
+<!--            </xs:sequence>-->
+<!--        </xs:complexType>-->
+<!--    </xs:element>-->
+
+<!--</xs:schema>-->
